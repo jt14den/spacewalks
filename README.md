@@ -1,5 +1,7 @@
 # Spacewalks Analysis
 
+Analysis of space walks from NASA and Russia. 
+
 Quick start:
 
 1. uv python install
